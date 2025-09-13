@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>HTML_20250911</title>
+    </head>
+    <body>
+        <h2>Đoạn văn và Định dạng Văn bản</h2>
+        <p>
+            <strong>Đây là một đoạn văn bản!</strong><br>
+            <em>Đây là một đoạn văn bản!</em><br>
+            <del>Đây là một đoạn văn bản!</del>
+        </p>
+
+        <h2>Danh sách Liệt kê</h2>
+        <h3>Dùng ul (unordered list)</h3>
+        <ul>
+            <li>BYD</li>
+            <li>Geely</li>
+            <li>Lynk & Co</li>
+        </ul>
+
+        <h3>Dùng ol (ordered list)</h3>
+        <ol>
+            <li>Bước 1: Chuẩn bị nguyên liệu</li>
+            <li>Bước 2: Sơ chế</li>
+            <li>Bước 3: Đớp!</li>
+        </ol>
+
+        <h3>Danh sách lồng nhau (list trong list)</h3>
+        <ul>
+            <li>
+                Món ăn
+                <ul>
+                    <li>Món khai vị</li>
+                    <li>Món chính</li>
+                    <li>Món tráng miệng</li>
+                </ul>
+            </li>
+            <li>
+                Đồ uống
+                <ol>
+                    <li>Nước ép</li>
+                    <li>Sinh tố</li>
+                </ol>
+            </li>
+        </ul>
+
+        <h2>Chèn liên kết và hình ảnh</h2>
+        <p>
+            <a href="https://www.google.com" target="" >Google</a>
+        </p>
+        <img src="https://placehold.co/400x200/B2D7E0/000?text=Hello+World" alt="Hello World">
+
+        <h2>Bảng Học sinh</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Thông tin học sinh</th>
+                    <th>Lớp</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Nguyễn Văn A</td>
+                    <td>11D3</td>
+                </tr>
+                <tr>
+                    <td>Nguyễn Văn B</td>
+                    <td>12A1</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="2">Tổng cộng: 2 học sinh</td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <h2>Biểu mẫu Đăng ký</h2>
+        <form action="/submit-form" method="get">
+            <div>
+                <label for="fullname">Họ và Tên:</label>
+                <input type="text" id="fullname" name="fullname">
+            </div>
+            <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+            </div>
+            <div>
+                <label for="password">Mật khẩu:</label>
+                <input type="password" id="password" name="password">
+            </div>
+            <div>
+                <p>Giới tính:</p>
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Nam</label>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Nữ</label>
+            </div>
+            <div>
+                <p>Sở thích:</p>
+                <input type="checkbox" id="sports" name="hobby" value="sports">
+                <label for="sports">Thể thao</label><br>
+                <input type="checkbox" id="music" name="hobby" value="music">
+                <label for="music">Âm nhạc</label><br>
+                <input type="checkbox" id="reading" name="hobby" value="reading">
+                <label for="reading">Đọc sách</label>
+            </div>
+            <div>
+                <label for="country">Quốc gia:</label>
+                <select id="country" name="country">
+                    <option value="vietnam">Việt Nam</option>
+                    <option value="usa">Nga</option>
+                    <option value="uk">Trung Quốc</option>
+                </select>
+            </div>
+            <button type="submit">Gửi</button>
+        </form>
+
+        <h2>Nhúng Nội dung</h2>
+        <h3>Nhúng video YouTube</h3>
+        <p>Video giới thiệu về HTML:</p>
+        <iframe width="875" height="492" src="https://www.youtube.com/embed/eS40pVuLQRU" title="DOTA ZEUS KILLING MACHINE: EPIC LONG GAME 60+ MINUTES (NEVER GIVE UP)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <h3>Tải tài liệu</h3>
+        <p>
+            <a href="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf">Tải tài liệu</a>
+        </p>
+    </body>
+</html>
